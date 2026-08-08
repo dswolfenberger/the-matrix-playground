@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="matrixCanvas"></canvas>
+    <img class="theMatrix" src="content/The_Matrix_Logo.webp" />
+    
+    <div class="modal">
+        <div class="intro">
+            <h1>You are presented with a choice</h1>
+            <p>Unfortunately, you must decide for yourself. This is your only chance. After this, there is no turning back.</p>   
+        </div>
+         <div class="pathSelection">
+                <label>
+                    <input type="radio" name="color" value="redpill"> Red Pill
+                </label>
+            <div class="vl"></div>
+                <label>
+                    <input type="radio" name="color" value="bluepill"> Blue Pill
+                </label>
+            </div> 
+        <button type="button" class="submitButton" id="choose">Make your decision</button>
+    </div>
+    
+<!-- scripts -->
+    <script src="js/func.js"></script>
+    <script src="js/matrix.js"></script>
+</body>

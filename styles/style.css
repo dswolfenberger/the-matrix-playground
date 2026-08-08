@@ -1,0 +1,86 @@
+body { 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+    justify-content: center; 
+    min-height: 100vh; 
+    margin: 0; 
+    row-gap: 2rem;
+    background: black;
+
+    font-family: "Roboto", sans-serif;
+} 
+.theMatrix {
+    max-width: 20rem;
+}
+
+ /* Matrix canvas produced with AI */
+#matrixCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.modal { 
+    background-color: #ffffffa6; 
+    padding: 3rem 2rem; 
+    max-width: 25rem; 
+    width: 100%; 
+    border-radius:2rem;
+    border: 2px solid green; 
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem; 
+
+    h1 {
+        font-size:22px;
+    }
+
+    .pathSelection { 
+        display: flex;
+        flex-direction: row; 
+        align-items: center;
+        justify-content: center;
+
+        label { 
+            cursor: pointer; 
+            display: flex;      
+            align-items: center;
+            gap: .8rem;
+
+            input { 
+                cursor: pointer; 
+                accent-color:green;
+            }   
+        } 
+
+        .vl {
+            border-left: 1px solid greenyellow;
+            height: 2rem; 
+            margin: 0 1.5rem;
+            align-self:center;
+        }    
+    } 
+
+    .submitButton { 
+        padding: 1rem 2rem; 
+        width: 100%;        
+        max-width: 15rem; 
+        background-color: black; 
+        color: white; 
+        border-radius: 10rem; 
+        border:2px solid black;
+        cursor: pointer; 
+    } 
+
+    .submitButton:hover { 
+        border:2px solid green;
+        transition: border 0.3s ease-in-out, transform 0.3s ease-in-out; 
+    } 
+}
